@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestión de Tareas - Programación V</title>
+    <!--===== Llamado al repositorio de Stylos ===== -->
+    <link rel="stylesheet" href="css/styles.css" /> 
+    <!--===== Implementaciòn de icono de sitio ===== -->
+    <link rel="icon" href="img/tareas.png" />
+</head>
+<body>
+    <header>
+        <!--===== Implementaciòn de imagen ===== -->
+        <img src="img/tareas.png" alt="Icono de tareas" />
+        <h1>Gestión de Tareas</h1>
+    </header>
+
+    <main>
+        <section class="formulario-section">    <!--===== Formulario de tareas ===== -->
+            <form id="formTareas">
+                <label for="tarea">Nombre de la Tarea:</label>
+                <input type="text" id="tarea" placeholder="Nombra la Tarea" required />
+                <label for="descripcion">Descripción:</label>
+                <input type="text" id="descripcion" placeholder="Descripción" />
+                <label for="fecha">Fecha y Hora:</label>
+                <input type="datetime-local" id="fecha" required />
+                <button type="submit" id="btnGuardar">Guardar Tarea</button> <!--===== Boton de guardar ===== -->
+            </form>
+        </section>
+
+        <!--===== Tabla ===== -->
+        <section class="tabla-section">
+            <table id="tablaTareas">
+                <thead>
+                    <tr>
+                        <th>ID</th> <!--===== fila ID ===== -->
+                        <th>Tarea</th> <!--===== fila Tarea ===== -->
+                        <th>Descripción</th> <!--===== fila Descripción ===== -->
+                        <th>Fecha</th><!--===== fila Fecha ===== -->
+                        <th>Completada</th><!--===== fila DE CHECKBOX Completada ===== -->
+                        <th>Acciones</th> <!--===== fila Acciones ===== -->
+                    </tr>
+                </thead>
+                <tbody id="lista"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>  <!--===== Pie de pagina ====-->
+            <strong>2025. Todos los derechos reservados</strong>
+        </p>
+    </footer>
+
+
+    <!--===== Llamado a cada uno de los repositorios de js ===== -->
+    <script src="js/idb.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
